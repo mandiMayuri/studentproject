@@ -1,0 +1,36 @@
+<style>
+body { font-family: Arial; background: #f2f2f2; padding: 30px; }
+h1 { color: #2c3e50; text-align: center; }
+a { background: green; color: white; padding: 10px 15px; text-decoration: none; border-radius: 5px; }
+table { width: 100%; background: white; margin-top: 20px; border-collapse: collapse; }
+th { background: #2c3e50; color: white; padding: 12px; }
+td { padding: 12px; text-align: center; border-bottom: 1px solid #ddd; }
+</style>
+
+<h1>Student Course Management System</h1>
+<h3 style="text-align:center;">Total Students: {{ total_students }} | Total Courses: {{ total_courses }}</h3>
+<a href="/add/">+ Add New Student</a>
+
+<table>
+<tr>
+<th>Name</th><th>Email</th><th>Phone</th><th>Course</th><th>Action</th>
+</tr>
+{% for s in students %}
+<tr>
+<td>{{ s.name }}</td>
+<td>{{ s.email }}</td>
+<td>{{ s.phone }}</td>
+<td>{{ s.course.course_name }}</td>
+<td>
+<a href="/edit/{{ s.id }}/" style="background:orange;">Edit</a>
+<a href="/delete/{{ s.id }}/" style="background:red;">Delete</a>
+</td>
+</tr>
+{% endfor %}
+</table>
+<br><br>
+<form method="GET">
+<input type="text" name="search" placeholder="Search by name" style="padding:10px; width:250px;">
+<button type="submit" style="padding:10px;">Search</button>
+</form>
+<a href="/logout/" style="background:black;">Logout</a>

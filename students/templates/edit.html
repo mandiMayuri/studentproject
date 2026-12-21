@@ -1,0 +1,18 @@
+<h1>Edit Student</h1>
+<form method="POST">
+{% csrf_token %}
+Name: <input type="text" name="name" value="{{ student.name }}"><br><br>
+Email: <input type="email" name="email" value="{{ student.email }}"><br><br>
+Phone: <input type="text" name="phone" value="{{ student.phone }}"><br><br>
+Course:
+<select name="course">
+{% for c in courses %}
+<option value="{{ c.id }}" {% if c.id == student.course.id %}selected{% endif %}>
+{{ c.course_name }}
+</option>
+{% endfor %}
+</select><br><br>
+<button type="submit">Update Student</button>
+</form>
+<br>
+<a href="/">Back to Home</a>

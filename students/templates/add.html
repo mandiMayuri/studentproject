@@ -1,0 +1,16 @@
+<h1>Add Student</h1>
+<form method="POST">
+{% csrf_token %}
+Name: <input type="text" name="name"><br><br>
+Email: <input type="email" name="email"><br><br>
+Phone: <input type="text" name="phone"><br><br>
+Course:
+<select name="course">
+{% for c in courses %}
+<option value="{{ c.id }}">{{ c.course_name }}</option>
+{% endfor %}
+</select><br><br>
+<button type="submit">Save Student</button>
+</form>
+<br>
+<a href="/">Back to Home</a>

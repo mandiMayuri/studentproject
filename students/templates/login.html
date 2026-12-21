@@ -1,0 +1,8 @@
+<h1 style="text-align:center;">Admin Login</h1>
+<form method="POST" style="text-align:center;">
+{% csrf_token %}
+Username: <input type="text" name="username"><br><br>
+Password: <input type="password" name="password"><br><br>
+<button type="submit">Login</button>
+</form>
+<p style="text-align:center; color:red;">{{ error }}</p>
