@@ -58,3 +58,14 @@ def login_view(request):
 def logout_view(request):
     logout(request)
     return redirect('/login/')
+@login_required
+def add_course(request):
+    if request.method == 'POST':
+        Course.objects.create(
+            course_name=request.POST['course_name'],
+            fees=request.POST['fees'],
+            duration=request.POST['duration']
+        )
+        return redirect('/')
+
+    return render(request, 'add_course.html')
