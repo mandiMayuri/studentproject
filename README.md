@@ -1,12 +1,23 @@
 # Student Course Management System
 
-Developed a web-based application using Python, Django, HTML, CSS, and SQLite to manage student and course details.
+A web-based application developed using Python and Django to manage student and course details efficiently.
 
 ## Features
-- Admin login and logout
-- Add, view, edit, and delete students
-- Search students by name
-- Dashboard with total students and total courses
+- Admin Login and Logout
+- Add, View, Edit, and Delete Students
+- Search Students by Name
+- Manage Course Details
+- Dashboard displaying Total Students and Total Courses
 
-## Tech Stack
-Python, Django, HTML, CSS, SQLite
+## Technologies Used
+- Python
+- Django
+- HTML
+- CSS
+- SQLite
+
+## Live Demo
+[Student Course Management System](https://mandimayuri.pythonanywhere.com/)
+
+## GitHub Repository
+[View Source Code](https://github.com/mandiMayuri/studentproject)
